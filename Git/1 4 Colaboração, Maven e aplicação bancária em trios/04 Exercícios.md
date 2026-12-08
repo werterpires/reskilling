@@ -42,6 +42,16 @@ Regras do começo ao fim:
 
 Cada exercício informa **Quem faz**. Os Exercícios 55, 56 e 57 acontecem ao mesmo tempo, um por integrante.
 
+### Contingência: trabalho em dupla ou individual
+
+O ideal é fazer em trio, mas, se faltar integrante ou alguém não puder cooperar, você ainda consegue concluir toda a sequência sem pular o fluxo de branches e Pull Requests:
+
+- **Em dupla:** uma pessoa assume dois papéis (por exemplo, Integrante 1 e Integrante 2, criando branches separadas para cada parte) e a outra assume o Integrante 3. Cada PR continua sendo revisada e aprovada pela outra pessoa.
+- **Individual:** assuma os três papéis em sequência, mantendo cada classe em sua própria branch a partir da `main` do esqueleto (`feature/cliente`, `feature/conta`, `feature/aplicacao-banco`), com três ajustes:
+  - **Exercício 50:** pule o convite de colegas e adicione apenas o instrutor como colaborador na **Entrega**.
+  - **Revisão de PRs (Exercícios 54, 59, 60, 62 e 64):** o GitHub bloqueia **Approve** e **Request changes** na própria PR. Faça uma autorrevisão em **Files changed** deixando ao menos um **Comment** com base no checklist e integre normalmente pelo botão **Merge pull request** (ou por merge local no Exercício 60).
+  - **Exercício 58 (`git fetch`):** execute os comandos normalmente contra `origin/...`; se quiser simular outro computador, clone o repositório em uma segunda pasta temporária.
+
 ---
 
 ## Ponto de partida
